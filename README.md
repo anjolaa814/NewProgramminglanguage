@@ -1,2 +1,11 @@
-# NewProgramminglanguage
-Exploring the new programming language :Mojo : Version 1.0 and going open source
+# Exploring Mojo : A New programming language 
+**Name: Anjola Adekunle**
+**StudentID: 123976250**
+
+## Topic Summary
+
+## My Role
+
+## Youtube Link and outline 
+
+## Research Notes
